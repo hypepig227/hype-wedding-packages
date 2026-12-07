@@ -31,11 +31,11 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 40,
               retouchedDetail: "Customer selected : 40\nDetailed retouch 25 + Color correction only 15",
-              priceSNS: 2975,
-              priceNoSNS: 3070, krwSNS: 4391000, krwNoSNS: 4534000,
+              priceSNS: 3040,
+              priceNoSNS: 3140, krwSNS: 4359000, krwNoSNS: 4502000,
               addons: [
                 { name: "4K Videography", price: null, desc: "Discounted Price (With SNS Upload Consent): USD 299 / Regular Price (No SNS Upload Consent): USD 426. Includes 2-3 min 4K pre-wedding video + 30-40 sec Full HD vertical video. Original video footage: USD 43." },
-                { name: "Studio Photography Addition", price: 291, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
+                { name: "Studio Photography Addition", price: 312, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
                 { name: "Two(2) Photographer Option", price: 340, desc: "Two photographers working simultaneously for different perspectives. Additional 10 retouched photos." },
                 { name: "Express Retouching Service", price: 85, desc: "10 retouched photos for invitation card. Completed within 7-10 days from photo selection date." },
                 { name: "Additional Retouching", price: 16, desc: "Per photo, up to 5 photos." },
@@ -58,11 +58,11 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 40,
               retouchedDetail: "Customer selected : 40\nDetailed retouch 25 + Color correction only 15",
-              priceSNS: 2980,
-              priceNoSNS: 3080, krwSNS: 4403000, krwNoSNS: 4546000,
+              priceSNS: 3050,
+              priceNoSNS: 3150, krwSNS: 4371000, krwNoSNS: 4514000,
               addons: [
                 { name: "4K Videography", price: null, desc: "Discounted Price (With SNS Upload Consent): USD 299 / Regular Price (No SNS Upload Consent): USD 426. Includes 2-3 min 4K pre-wedding video + 30-40 sec Full HD vertical video. Original video footage: USD 43." },
-                { name: "Studio Photography Addition", price: 291, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
+                { name: "Studio Photography Addition", price: 312, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
                 { name: "Two(2) Photographer Option", price: 340, desc: "Two photographers working simultaneously for different perspectives. Additional 10 retouched photos." },
                 { name: "Express Retouching Service", price: 85, desc: "10 retouched photos for invitation card. Completed within 7-10 days from photo selection date." },
                 { name: "Additional Retouching", price: 16, desc: "Per photo, up to 5 photos." },
@@ -85,12 +85,12 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 40,
               retouchedDetail: "Customer selected : 40\nDetailed retouch 25 + Color correction only 15",
-              priceSNS: 3030,
-              priceNoSNS: 3125, krwSNS: 4474000, krwNoSNS: 4617000,
+              priceSNS: 3100,
+              priceNoSNS: 3200, krwSNS: 4443000, krwNoSNS: 4586000,
               addons: [
                 { name: "Ettera Dress Upgrade", price: 220, desc: "Basic dresses: No extra charge. Upgrade line (non-basic): USD 220 per dress. Can be paid on-site by credit card." },
                 { name: "4K Videography", price: null, desc: "Discounted Price (With SNS Upload Consent): USD 299 / Regular Price (No SNS Upload Consent): USD 426. Includes 2-3 min 4K pre-wedding video + 30-40 sec Full HD vertical video. Original video footage: USD 43." },
-                { name: "Studio Photography Addition", price: 291, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
+                { name: "Studio Photography Addition", price: 312, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
                 { name: "Two(2) Photographer Option", price: 340, desc: "Two photographers working simultaneously for different perspectives. Additional 10 retouched photos." },
                 { name: "Express Retouching Service", price: 85, desc: "10 retouched photos for invitation card. Completed within 7-10 days from photo selection date." },
                 { name: "Additional Retouching", price: 16, desc: "Per photo, up to 5 photos." },
@@ -121,11 +121,11 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 40,
               retouchedDetail: "Customer selected : 40\nDetailed retouch 25 + Color correction only 15",
-              priceSNS: 2685,
-              priceNoSNS: 2780, krwSNS: 3962000, krwNoSNS: 4105000,
+              priceSNS: 2795,
+              priceNoSNS: 2895, krwSNS: 4002000, krwNoSNS: 4145000,
               addons: [
                 { name: "4K Videography", price: null, desc: "Discounted Price (With SNS Upload Consent): USD 299 / Regular Price (No SNS Upload Consent): USD 426. Includes 2-3 min 4K pre-wedding video + 30-40 sec Full HD vertical video. Original video footage: USD 43." },
-                { name: "Studio Photography Addition", price: 291, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension." },
+                { name: "Studio Photography Addition", price: 312, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension." },
                 { name: "Two(2) Photographer Option", price: 340, desc: "Two photographers working simultaneously for different perspectives. Additional 10 retouched photos." },
                 { name: "Express Retouching Service", price: 85, desc: "10 retouched photos for invitation card. Completed within 7-10 days from photo selection date." },
                 { name: "Additional Retouching", price: 16, desc: "Per photo, up to 5 photos." },
@@ -148,11 +148,11 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 40,
               retouchedDetail: "Customer selected : 40\nDetailed retouch 25 + Color correction only 15",
-              priceSNS: 2695,
-              priceNoSNS: 2790, krwSNS: 3974000, krwNoSNS: 4117000,
+              priceSNS: 2805,
+              priceNoSNS: 2900, krwSNS: 4014000, krwNoSNS: 4157000,
               addons: [
                 { name: "4K Videography", price: null, desc: "Discounted Price (With SNS Upload Consent): USD 299 / Regular Price (No SNS Upload Consent): USD 426. Includes 2-3 min 4K pre-wedding video + 30-40 sec Full HD vertical video. Original video footage: USD 43." },
-                { name: "Studio Photography Addition", price: 291, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension." },
+                { name: "Studio Photography Addition", price: 312, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension." },
                 { name: "Two(2) Photographer Option", price: 340, desc: "Two photographers working simultaneously for different perspectives. Additional 10 retouched photos." },
                 { name: "Express Retouching Service", price: 85, desc: "10 retouched photos for invitation card. Completed within 7-10 days from photo selection date." },
                 { name: "Additional Retouching", price: 16, desc: "Per photo, up to 5 photos." },
@@ -175,12 +175,12 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 40,
               retouchedDetail: "Customer selected : 40\nDetailed retouch 25 + Color correction only 15",
-              priceSNS: 2740,
-              priceNoSNS: 2840, krwSNS: 4045000, krwNoSNS: 4188000,
+              priceSNS: 2850,
+              priceNoSNS: 2950, krwSNS: 4085000, krwNoSNS: 4228000,
               addons: [
                 { name: "Ettera Dress Upgrade", price: 220, desc: "Basic dresses: No extra charge. Upgrade line (non-basic): USD 220 per dress. Can be paid on-site by credit card." },
                 { name: "4K Videography", price: null, desc: "Discounted Price (With SNS Upload Consent): USD 299 / Regular Price (No SNS Upload Consent): USD 426. Includes 2-3 min 4K pre-wedding video + 30-40 sec Full HD vertical video. Original video footage: USD 43." },
-                { name: "Studio Photography Addition", price: 291, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension." },
+                { name: "Studio Photography Addition", price: 312, desc: "Includes Studio Rental, additional fee of stylist accompaniment. 2 hours of studio photography before outdoor shooting. Additional 5 retouched photos. Additional interpreter and transportation fees apply for time extension." },
                 { name: "Two(2) Photographer Option", price: 340, desc: "Two photographers working simultaneously for different perspectives. Additional 10 retouched photos." },
                 { name: "Express Retouching Service", price: 85, desc: "10 retouched photos for invitation card. Completed within 7-10 days from photo selection date." },
                 { name: "Additional Retouching", price: 16, desc: "Per photo, up to 5 photos." },
@@ -212,8 +212,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 30,
           retouchedDetail: "Customer Selected: 30",
-          priceSNS: 2465,
-          priceNoSNS: 2550, krwSNS: 3633000, krwNoSNS: 3761000,
+          priceSNS: 2515,
+          priceNoSNS: 2605, krwSNS: 3601000, krwNoSNS: 3730000,
           addons: [
             { name: "4K Videography (Drone included)", price: 426, desc: "Weather permitting. 2 min 4K pre-wedding video + 10 sec drone clip (with BGM) + Portrait highlight video for SNS. Final video delivered within 6 weeks. Note: Original video footage NOT provided." },
             { name: "Film Photography (Drone included)", price: 426, desc: "Weather permitting. Includes color correction photos + 4K drone video approx. 20 sec (with BGM) + Portrait highlight video for SNS. Final video delivered within 6 weeks. Note: First 30 teams: FREE." },
@@ -241,8 +241,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 30,
           retouchedDetail: "Customer Selected: 30",
-          priceSNS: 2535,
-          priceNoSNS: 2620, krwSNS: 3738000, krwNoSNS: 3867000,
+          priceSNS: 2590,
+          priceNoSNS: 2680, krwSNS: 3706000, krwNoSNS: 3835000,
           addons: [
             { name: "4K Videography (Drone included)", price: 426, desc: "Weather permitting. 2 min 4K pre-wedding video + 10 sec drone clip (with BGM) + Portrait highlight video for SNS. Final video delivered within 6 weeks. Note: Original video footage NOT provided." },
             { name: "Film Photography (Drone included)", price: 426, desc: "Weather permitting. Includes color correction photos + 4K drone video approx. 20 sec (with BGM) + Portrait highlight video for SNS. Final video delivered within 6 weeks. Note: First 30 teams: FREE." },
@@ -270,8 +270,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 30,
           retouchedDetail: "Customer Selected: 30",
-          priceSNS: 2555,
-          priceNoSNS: 2640, krwSNS: 3766000, krwNoSNS: 3895000,
+          priceSNS: 2610,
+          priceNoSNS: 2700, krwSNS: 3735000, krwNoSNS: 3864000,
           addons: [
             { name: "4K Videography (Drone included)", price: 426, desc: "Weather permitting. 2 min 4K pre-wedding video + 10 sec drone clip (with BGM) + Portrait highlight video for SNS. Final video delivered within 6 weeks. Note: Original video footage NOT provided." },
             { name: "Film Photography (Drone included)", price: 426, desc: "Weather permitting. Includes color correction photos + 4K drone video approx. 20 sec (with BGM) + Portrait highlight video for SNS. Final video delivered within 6 weeks. Note: First 30 teams: FREE." },
@@ -307,8 +307,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 60,
           retouchedDetail: "Detailed retouch: 30 (each in 3 tones: Natural / Film / B&W) + Color correction only: 30",
-          priceSNS: 2405,
-          priceNoSNS: 2495, krwSNS: 3548000, krwNoSNS: 3676000,
+          priceSNS: 2480,
+          priceNoSNS: 2570, krwSNS: 3548000, krwNoSNS: 3676000,
           addons: [
             { name: "4K Videography (Drone included)", price: 340, desc: "Approx. 3 min music video format (with BGM). Natural direction + emotional scene-focused. Cinematic & Candid feel. Drone shooting weather permitting." },
             { name: "Two(2) Photographer Option", price: 128, desc: "Additional Photographer (@greemy_ellie). Two photographers working simultaneously for different perspectives. Additional 10 detailed retouched photos." },
@@ -333,8 +333,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 60,
           retouchedDetail: "Detailed retouch: 30 (each in 3 tones: Natural / Film / B&W) + Color correction only: 30",
-          priceSNS: 2580,
-          priceNoSNS: 2665, krwSNS: 3802000, krwNoSNS: 3931000,
+          priceSNS: 2635,
+          priceNoSNS: 2725, krwSNS: 3771000, krwNoSNS: 3899000,
           addons: [
             { name: "4K Videography (Drone included)", price: 340, desc: "Approx. 3 min music video format (with BGM). Natural direction + emotional scene-focused. Cinematic & Candid feel. Drone shooting weather permitting." },
             { name: "Two(2) Photographer Option", price: 128, desc: "Additional Photographer (@greemy_ellie). Two photographers working simultaneously for different perspectives. Additional 10 detailed retouched photos." },
@@ -359,8 +359,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 60,
           retouchedDetail: "Detailed retouch: 30 (each in 3 tones: Natural / Film / B&W) + Color correction only: 30",
-          priceSNS: 2610,
-          priceNoSNS: 2700, krwSNS: 3852000, krwNoSNS: 3981000,
+          priceSNS: 2670,
+          priceNoSNS: 2760, krwSNS: 3821000, krwNoSNS: 3949000,
           addons: [
             { name: "4K Videography (Drone included)", price: 340, desc: "Approx. 3 min music video format (with BGM). Natural direction + emotional scene-focused. Cinematic & Candid feel. Drone shooting weather permitting." },
             { name: "Two(2) Photographer Option", price: 128, desc: "Additional Photographer (@greemy_ellie). Two photographers working simultaneously for different perspectives. Additional 10 detailed retouched photos." },
@@ -385,8 +385,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 60,
           retouchedDetail: "Detailed retouch: 30 (each in 3 tones: Natural / Film / B&W) + Color correction only: 30",
-          priceSNS: 2595,
-          priceNoSNS: 2685, krwSNS: 3831000, krwNoSNS: 3960000,
+          priceSNS: 2655,
+          priceNoSNS: 2745, krwSNS: 3799000, krwNoSNS: 3928000,
           addons: [
             { name: "4K Videography (Drone included)", price: 340, desc: "Approx. 3 min music video format (with BGM). Natural direction + emotional scene-focused. Cinematic & Candid feel. Drone shooting weather permitting." },
             { name: "Two(2) Photographer Option", price: 128, desc: "Additional Photographer (@greemy_ellie). Two photographers working simultaneously for different perspectives. Additional 10 detailed retouched photos." },
@@ -425,7 +425,7 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 2450,
+              priceSNS: 2525,
               priceNoSNS: null, krwSNS: 3612000,
               addons: [
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
@@ -451,8 +451,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 2620,
-              priceNoSNS: null, krwSNS: 3867000,
+              priceSNS: 2680,
+              priceNoSNS: null, krwSNS: 3835000,
               addons: [
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
                 { name: "Additional Shooting Time and Location", price: 128, desc: "Based on 1 hour and 1 location. Additional stylist accompaniment fees apply for time extension. Available upon booking." },
@@ -477,8 +477,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 2640,
-              priceNoSNS: null, krwSNS: 3895000,
+              priceSNS: 2700,
+              priceNoSNS: null, krwSNS: 3864000,
               addons: [
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
                 { name: "Additional Shooting Time and Location", price: 128, desc: "Based on 1 hour and 1 location. Additional stylist accompaniment fees apply for time extension. Available upon booking." },
@@ -503,8 +503,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 2745,
-              priceNoSNS: null, krwSNS: 4052000,
+              priceSNS: 2810,
+              priceNoSNS: null, krwSNS: 4021000,
               addons: [
                 { name: "Ettera Dress Upgrade", price: 220, desc: "Basic dresses: No extra charge. Upgrade line (non-basic): USD 220 per dress. Can be paid on-site by credit card." },
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
@@ -539,7 +539,7 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 3145,
+              priceSNS: 3240,
               priceNoSNS: null, krwSNS: 4642000,
               addons: [
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
@@ -566,8 +566,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 3315,
-              priceNoSNS: null, krwSNS: 4896000,
+              priceSNS: 3395,
+              priceNoSNS: null, krwSNS: 4865000,
               addons: [
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
                 { name: "Additional Shooting Time and Location", price: 128, desc: "Based on 1 hour and 1 location. Additional stylist accompaniment fees apply for time extension. Available upon booking." },
@@ -593,8 +593,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 3335,
-              priceNoSNS: null, krwSNS: 4925000,
+              priceSNS: 3415,
+              priceNoSNS: null, krwSNS: 4893000,
               addons: [
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
                 { name: "Additional Shooting Time and Location", price: 128, desc: "Based on 1 hour and 1 location. Additional stylist accompaniment fees apply for time extension. Available upon booking." },
@@ -620,8 +620,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 25,
               retouchedDetail: "+Special Offer: 2 color tones (Natural / B&W)",
-              priceSNS: 3440,
-              priceNoSNS: null, krwSNS: 5082000,
+              priceSNS: 3520,
+              priceNoSNS: null, krwSNS: 5051000,
               addons: [
                 { name: "Ettera Dress Upgrade", price: 220, desc: "Basic dresses: No extra charge. Upgrade line (non-basic): USD 220 per dress. Can be paid on-site by credit card." },
                 { name: "Film Photography", price: 128, desc: "2 rolls of Film included. Inclusive Printing & Scanning service fee." },
@@ -657,8 +657,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 20,
           retouchedDetail: "Customer Selected: 20 (Retouched + Color Correction)",
-          priceSNS: 2535,
-          priceNoSNS: 2580, krwSNS: 3741000, krwNoSNS: 3805000,
+          priceSNS: 2615,
+          priceNoSNS: 2660, krwSNS: 3741000, krwNoSNS: 3805000,
           addons: [
             { name: "Pre-Wedding 4K Cinematic Drone Shooting", price: 170, desc: "Weather permitting. 1-2 min landscape video (Full HD or 4K). Logo positioned at bottom. Original drone footage: USD 47." },
             { name: "Studio Photography Addition", price: 239, desc: "Studio Rental fee NOT included. 1 hr session before outdoor shooting. Additional 5 detailed retouched photos. Additional stylist, interpreter and transportation fees apply. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
@@ -685,8 +685,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 20,
           retouchedDetail: "Customer Selected: 20 (Retouched + Color Correction)",
-          priceSNS: 2570,
-          priceNoSNS: 2615, krwSNS: 3790000, krwNoSNS: 3854000,
+          priceSNS: 2645,
+          priceNoSNS: 2690, krwSNS: 3790000, krwNoSNS: 3854000,
           addons: [
             { name: "Dress Line Upgrade", price: null, desc: "Additional charges apply depending on the dress line at Nervi." },
             { name: "Pre-Wedding 4K Cinematic Drone Shooting", price: 170, desc: "Weather permitting. 1-2 min landscape video (Full HD or 4K). Logo positioned at bottom. Original drone footage: USD 47." },
@@ -714,8 +714,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 20,
           retouchedDetail: "Customer Selected: 20 (Retouched + Color Correction)",
-          priceSNS: 2615,
-          priceNoSNS: 2660, krwSNS: 3859000, krwNoSNS: 3923000,
+          priceSNS: 2695,
+          priceNoSNS: 2740, krwSNS: 3859000, krwNoSNS: 3923000,
           addons: [
             { name: "Pre-Wedding 4K Cinematic Drone Shooting", price: 170, desc: "Weather permitting. 1-2 min landscape video (Full HD or 4K). Logo positioned at bottom. Original drone footage: USD 47." },
             { name: "Studio Photography Addition", price: 239, desc: "Studio Rental fee NOT included. 1 hr session before outdoor shooting. Additional 5 detailed retouched photos. Additional stylist, interpreter and transportation fees apply. Note: Props such as confetti must be prepared by the couple with advanced notification to Hype Wedding." },
@@ -742,8 +742,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 20,
           retouchedDetail: "Customer Selected: 20 (Retouched + Color Correction)",
-          priceSNS: 2770,
-          priceNoSNS: 2815, krwSNS: 4090000, krwNoSNS: 4155000,
+          priceSNS: 2855,
+          priceNoSNS: 2900, krwSNS: 4090000, krwNoSNS: 4155000,
           addons: [
             { name: "Ettera Dress Upgrade", price: 220, desc: "Basic dresses: No extra charge. Upgrade line (non-basic): USD 220 per dress. Can be paid on-site by credit card." },
             { name: "Pre-Wedding 4K Cinematic Drone Shooting", price: 170, desc: "Weather permitting. 1-2 min landscape video (Full HD or 4K). Logo positioned at bottom. Original drone footage: USD 47." },
@@ -779,8 +779,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 30,
           retouchedDetail: "Customer Selected: 25 + Photographer Selected: 5",
-          priceSNS: 2445,
-          priceNoSNS: 2530, krwSNS: 3602000, krwNoSNS: 3731000,
+          priceSNS: 2515,
+          priceNoSNS: 2605, krwSNS: 3602000, krwNoSNS: 3731000,
           addons: [
             { name: "Videography - Younangman", price: 588, desc: "Female videographer (@you__nangman). 4K cinematic highlight film (approx. 3 min). No time limit on filming, accompanies entire photoshoot. 10-15 sec vertical SNS reel video included." },
             { name: "Videography - Cine Mouve", price: 511, desc: "Videographer (@cine_mauve). Main cinematic video (approx. 3 min). 4K highlight video 20-30 sec. Drone footage subject to weather and airspace regulations. Accompanies entire photoshoot." },
@@ -805,8 +805,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 30,
           retouchedDetail: "Customer Selected: 25 + Photographer Selected: 5",
-          priceSNS: 2655,
-          priceNoSNS: 2740, krwSNS: 3917000, krwNoSNS: 4045000,
+          priceSNS: 2715,
+          priceNoSNS: 2805, krwSNS: 3885000, krwNoSNS: 4014000,
           addons: [
             { name: "Videography - Younangman", price: 588, desc: "Female videographer (@you__nangman). 4K cinematic highlight film (approx. 3 min). No time limit on filming, accompanies entire photoshoot. 10-15 sec vertical SNS reel video included." },
             { name: "Videography - Cine Mouve", price: 511, desc: "Videographer (@cine_mauve). Main cinematic video (approx. 3 min). 4K highlight video 20-30 sec. Drone footage subject to weather and airspace regulations. Accompanies entire photoshoot." },
@@ -831,8 +831,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 30,
           retouchedDetail: "Customer Selected: 25 + Photographer Selected: 5",
-          priceSNS: 2640,
-          priceNoSNS: 2725, krwSNS: 3895000, krwNoSNS: 4024000,
+          priceSNS: 2700,
+          priceNoSNS: 2790, krwSNS: 3864000, krwNoSNS: 3992000,
           addons: [
             { name: "Videography - Younangman", price: 588, desc: "Female videographer (@you__nangman). 4K cinematic highlight film (approx. 3 min). No time limit on filming, accompanies entire photoshoot. 10-15 sec vertical SNS reel video included." },
             { name: "Videography - Cine Mouve", price: 511, desc: "Videographer (@cine_mauve). Main cinematic video (approx. 3 min). 4K highlight video 20-30 sec. Drone footage subject to weather and airspace regulations. Accompanies entire photoshoot." },
@@ -895,7 +895,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses (Shoes NOT included)","2 Suits (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Drone Videography (Approx. 40-sec Edited Video in Landscape Format)","Pre-Wedding Highlight Video (Approx. 1 min, Landscape Format)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 3480, priceNoSNS: 3575, krwSNS: 5139000, krwNoSNS: 5282000,
+              priceSNS: 3560, priceNoSNS: 3660, krwSNS: 5108000, krwNoSNS: 5251000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min). Note: When adding videography, the basic 1-min highlight video is upgraded to 3-4 min." },
@@ -919,7 +919,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 White Heel (KR 44~77, Heel 220~255cm)","2 Suits (Shirt and Shoes NOT included, Top 95~120 / Bottom 28~39in)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Drone Videography (Approx. 40-sec Edited Video in Landscape Format)","Pre-Wedding Highlight Video (Approx. 1 min, Landscape Format)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 3465, priceNoSNS: 3560, krwSNS: 5121000, krwNoSNS: 5264000,
+              priceSNS: 3570, priceNoSNS: 3670, krwSNS: 5121000, krwNoSNS: 5264000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min). Note: When adding videography, the basic 1-min highlight video is upgraded to 3-4 min." },
@@ -943,7 +943,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses (Shoes NOT included)","2 Suits (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Drone Videography (Approx. 40-sec Edited Video in Landscape Format)","Pre-Wedding Highlight Video (Approx. 1 min, Landscape Format)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 3520, priceNoSNS: 3615, krwSNS: 5202000, krwNoSNS: 5345000,
+              priceSNS: 3605, priceNoSNS: 3705, krwSNS: 5171000, krwNoSNS: 5314000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min). Note: When adding videography, the basic 1-min highlight video is upgraded to 3-4 min." },
@@ -975,7 +975,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses (Shoes NOT included)","2 Suits (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Drone Videography (Approx. 40-sec Edited Video in Landscape Format)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 2900, priceNoSNS: 2995, krwSNS: 4281000, krwNoSNS: 4424000,
+              priceSNS: 2965, priceNoSNS: 3065, krwSNS: 4250000, krwNoSNS: 4393000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min)." },
@@ -999,7 +999,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 White Heel (KR 44~77, Heel 220~255cm)","2 Suits (Shirt and Shoes NOT included, Top 95~120 / Bottom 28~39in)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Drone Videography (Approx. 40-sec Edited Video in Landscape Format)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 2890, priceNoSNS: 2985, krwSNS: 4263000, krwNoSNS: 4406000,
+              priceSNS: 2975, priceNoSNS: 3075, krwSNS: 4263000, krwNoSNS: 4406000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min)." },
@@ -1023,7 +1023,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses (Shoes NOT included)","2 Suits (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Drone Videography (Approx. 40-sec Edited Video in Landscape Format)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 2945, priceNoSNS: 3040, krwSNS: 4344000, krwNoSNS: 4487000,
+              priceSNS: 3010, priceNoSNS: 3110, krwSNS: 4313000, krwNoSNS: 4456000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min)." },
@@ -1055,7 +1055,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses (Shoes NOT included)","2 Suits (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 2805, priceNoSNS: 2900, krwSNS: 4138000, krwNoSNS: 4281000,
+              priceSNS: 2865, priceNoSNS: 2965, krwSNS: 4107000, krwNoSNS: 4250000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min)." },
@@ -1079,7 +1079,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 White Heel (KR 44~77, Heel 220~255cm)","2 Suits (Shirt and Shoes NOT included, Top 95~120 / Bottom 28~39in)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 2530, priceNoSNS: 2625, krwSNS: 3731000, krwNoSNS: 3874000,
+              priceSNS: 2605, priceNoSNS: 2705, krwSNS: 3731000, krwNoSNS: 3874000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min)." },
@@ -1103,7 +1103,7 @@ const PHOTOGRAPHERS = {
               inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses (Shoes NOT included)","2 Suits (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Drone Photography (Upon Client Request Only)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)","Note: Drone photography and videography are subject to weather conditions."],
               shootingTime: "5 hours", locations: "3-4 sites", originalPhotos: "1,000+", retouched: 40,
               retouchedDetail: "Customer Selected: 20 + Photographer Selected: 20",
-              priceSNS: 2845, priceNoSNS: 2945, krwSNS: 4201000, krwNoSNS: 4344000,
+              priceSNS: 2910, priceNoSNS: 3010, krwSNS: 4170000, krwNoSNS: 4313000,
               addons: [
                 { name: "Two(2) Photographer Option", price: 255, desc: "Additional 600 original photos. Two photographers working simultaneously for different perspectives." },
                 { name: "Additional Videography", price: 426, desc: "Original video footage + professionally edited pre-wedding video (3-4 min) + portrait highlight video for SNS (1 min)." },
@@ -1140,8 +1140,8 @@ const PHOTOGRAPHERS = {
           originalPhotos: "1,000+",
           retouched: 25,
           retouchedDetail: "Outdoor: 20 + Studio: 5 (Customer Selected)",
-          priceSNS: 2695,
-          priceNoSNS: 2790, krwSNS: 3974000, krwNoSNS: 4117000,
+          priceSNS: 2755,
+          priceNoSNS: 2850, krwSNS: 3942000, krwNoSNS: 4085000,
           addons: [
             { name: "Bridal Hwang Dress Upgrade (Premium Label)", price: null, desc: "Basic Label: No extra charge. Premium Label: Additional USD 255 to USD 2,980 per dress. Pay on-site or in USD to Hype Wedding after fitting." },
             { name: "4K Videography", price: null, desc: "Weather permitting. Price TBD based on client selection. Choose 1 of 3 videographers: @_harufilm_jeju / @studio.cachito / @oou.rin. Delivered via email." },
@@ -1178,8 +1178,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "Customer Selected: 30",
-              priceSNS: 2595,
-              priceNoSNS: 2770, krwSNS: 3831000, krwNoSNS: 4088000,
+              priceSNS: 2655,
+              priceNoSNS: 2830, krwSNS: 3799000, krwNoSNS: 4057000,
               addons: [
                 { name: "Additional Retouched Photo", price: 85, desc: "Maximum 10 photos available." },
                 { name: "Film-Like Edited Photos", price: 255, desc: "Reference: @yeongrami_filmlike. 1 additional sub-photographer. Original photos: 30 photos. Detailed retouched: 10 photos." },
@@ -1203,8 +1203,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "Customer Selected: 30",
-              priceSNS: 2710,
-              priceNoSNS: 2880, krwSNS: 3995000, krwNoSNS: 4253000,
+              priceSNS: 2770,
+              priceNoSNS: 2945, krwSNS: 3964000, krwNoSNS: 4221000,
               addons: [
                 { name: "Additional Retouched Photo", price: 85, desc: "Maximum 10 photos available." },
                 { name: "Film-Like Edited Photos", price: 255, desc: "Reference: @yeongrami_filmlike. 1 additional sub-photographer. Original photos: 30 photos. Detailed retouched: 10 photos." },
@@ -1228,8 +1228,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "Customer Selected: 30",
-              priceSNS: 2735,
-              priceNoSNS: 2910, krwSNS: 4038000, krwNoSNS: 4296000,
+              priceSNS: 2800,
+              priceNoSNS: 2975, krwSNS: 4007000, krwNoSNS: 4264000,
               addons: [
                 { name: "Ettera Dress Upgrade", price: 220, desc: "Basic dresses: No extra charge. Upgrade line (non-basic): USD 220 per dress. Can be paid on-site by credit card." },
                 { name: "Additional Retouched Photo", price: 85, desc: "Maximum 10 photos available." },
@@ -1262,8 +1262,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "Customer Selected: 30",
-              priceSNS: 2815,
-              priceNoSNS: 2985, krwSNS: 4153000, krwNoSNS: 4410000,
+              priceSNS: 2875,
+              priceNoSNS: 3055, krwSNS: 4121000, krwNoSNS: 4378000,
               addons: [
                 { name: "Additional Retouched Photo", price: 85, desc: "Maximum 10 photos available." },
                 { name: "Film-Like Edited Photos", price: 255, desc: "Reference: @yeongrami_filmlike. 1 additional sub-photographer. Original photos: 30 photos. Detailed retouched: 10 photos." },
@@ -1287,8 +1287,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "Customer Selected: 30",
-              priceSNS: 2925,
-              priceNoSNS: 3100, krwSNS: 4317000, krwNoSNS: 4574000,
+              priceSNS: 2990,
+              priceNoSNS: 3170, krwSNS: 4286000, krwNoSNS: 4543000,
               addons: [
                 { name: "Additional Retouched Photo", price: 85, desc: "Maximum 10 photos available." },
                 { name: "Film-Like Edited Photos", price: 255, desc: "Reference: @yeongrami_filmlike. 1 additional sub-photographer. Original photos: 30 photos. Detailed retouched: 10 photos." },
@@ -1312,8 +1312,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "Customer Selected: 30",
-              priceSNS: 2955,
-              priceNoSNS: 3125, krwSNS: 4360000, krwNoSNS: 4617000,
+              priceSNS: 3020,
+              priceNoSNS: 3200, krwSNS: 4328000, krwNoSNS: 4586000,
               addons: [
                 { name: "Ettera Dress Upgrade", price: 220, desc: "Basic dresses: No extra charge. Upgrade line (non-basic): USD 220 per dress. Can be paid on-site by credit card." },
                 { name: "Additional Retouched Photo", price: 85, desc: "Maximum 10 photos available." },
@@ -1354,8 +1354,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 20,
               retouchedDetail: "",
-              priceSNS: 2185,
-              priceNoSNS: null, krwSNS: 3217000,
+              priceSNS: 2505,
+              priceNoSNS: null, krwSNS: 3586000,
               addons: [
                 { name: "Express Retouching Service", price: 8, desc: "Per image. 10 retouched photos for invitation card. Completed within 2 weeks from photo selection date." },
               ],
@@ -1376,8 +1376,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 20,
               retouchedDetail: "Customer Selected: 20",
-              priceSNS: 2565,
-              priceNoSNS: null, krwSNS: 3786000,
+              priceSNS: 2590,
+              priceNoSNS: null, krwSNS: 3704000,
               addons: [
                 { name: "Express Retouching Service", price: 8, desc: "Per image. 10 retouched photos for invitation card. Completed within 2 weeks from photo selection date." },
               ],
@@ -1406,8 +1406,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "",
-              priceSNS: 2375,
-              priceNoSNS: null, krwSNS: 3500000,
+              priceSNS: 2700,
+              priceNoSNS: null, krwSNS: 3869000,
               addons: [
                 { name: "Express Retouching Service", price: 8, desc: "Per image. 10 retouched photos for invitation card. Completed within 2 weeks from photo selection date." },
               ],
@@ -1428,8 +1428,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 30,
               retouchedDetail: "Customer Selected: 30",
-              priceSNS: 2970,
-              priceNoSNS: null, krwSNS: 4383000,
+              priceSNS: 3005,
+              priceNoSNS: null, krwSNS: 4302000,
               addons: [
                 { name: "Express Retouching Service", price: 8, desc: "Per image. 10 retouched photos for invitation card. Completed within 2 weeks from photo selection date." },
               ],
@@ -1458,8 +1458,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 35,
               retouchedDetail: "",
-              priceSNS: 2660,
-              priceNoSNS: null, krwSNS: 3924000,
+              priceSNS: 2995,
+              priceNoSNS: null, krwSNS: 4294000,
               addons: [
                 { name: "Express Retouching Service", price: 8, desc: "Per image. 10 retouched photos for invitation card. Completed within 2 weeks from photo selection date." },
               ],
@@ -1480,8 +1480,8 @@ const PHOTOGRAPHERS = {
               originalPhotos: "1,000+",
               retouched: 35,
               retouchedDetail: "Customer Selected: 35",
-              priceSNS: 3465,
-              priceNoSNS: null, krwSNS: 5123000,
+              priceSNS: 3515,
+              priceNoSNS: null, krwSNS: 5041000,
               addons: [
                 { name: "Express Retouching Service", price: 8, desc: "Per image. 10 retouched photos for invitation card. Completed within 2 weeks from photo selection date." },
               ],
@@ -1508,7 +1508,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session (2 Photographers)","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","4K Videography (2:30 behind-the-scenes video, Original + Final)","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "4 hours", locations: "2 sites (1 Outdoor + 1 Indoor)", originalPhotos: "1,000+", retouched: 25,
           retouchedDetail: "Customer Selected: 25",
-          priceSNS: 2610, priceNoSNS: 2705, krwSNS: 3850000, krwNoSNS: 3990000,
+          priceSNS: 2685, priceNoSNS: 2785, krwSNS: 3850000, krwNoSNS: 3990000,
           addons: [
             { name: "Night Photography", price: 128, desc: "Location: Dongjak Bridge (Han River, Seoul). 1 hour additional. 5 additional retouched photos. Additional stylist/interpreter/transport fees apply." },
             { name: "Studio Photography Addition", price: null, desc: "Price varies by studio; booked after consultation." },
@@ -1532,7 +1532,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "5 hours", locations: "2-3 sites (1-2 Outdoor + 1 Indoor, or 2-3 Outdoor only)", originalPhotos: "1,000+", retouched: 30,
           retouchedDetail: "Customer Selected: 23 + Photographer Selected: 7",
-          priceSNS: 2820, priceNoSNS: 2905, krwSNS: 4160000, krwNoSNS: 4289000,
+          priceSNS: 2905, priceNoSNS: 2995, krwSNS: 4160000, krwNoSNS: 4289000,
           addons: [
             { name: "4K Videography (Younangman)", price: 657, desc: "4K cinematic highlight film approx. 3 min. No time limit, accompanies entire photoshoot. Portrait SNS video: USD 41 (30 sec). Original footage: USD 41 (20 min). Express Retouching: USD 124." },
             { name: "Studio Photography Addition", price: null, desc: "Studio rental fee charged separately. Studio list provided upon request. Additional stylist/interpreter/transport fees apply." },
@@ -1556,7 +1556,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","1 Dress + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "3 hours", locations: "2 sites", originalPhotos: "500+", retouched: 20,
           retouchedDetail: "Customer Selected: 20. Up to 2 outfits.",
-          priceSNS: 2025, priceNoSNS: 2085, krwSNS: 2983000, krwNoSNS: 3069000,
+          priceSNS: 2085, priceNoSNS: 2145, krwSNS: 2983000, krwNoSNS: 3069000,
           addons: [
             { name: "Additional 1-Hour", price: 100, desc: "Additional stylist/interpreter/transport fees apply." },
             { name: "Studio Rental", price: null, desc: "Price varies by studio; booked after consultation." },
@@ -1577,7 +1577,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "5 hours", locations: "3 sites", originalPhotos: "1,000+", retouched: 30,
           retouchedDetail: "Customer Selected: 30. Up to 3 outfits.",
-          priceSNS: 2635, priceNoSNS: 2715, krwSNS: 3889000, krwNoSNS: 4003000,
+          priceSNS: 2715, priceNoSNS: 2795, krwSNS: 3889000, krwNoSNS: 4003000,
           addons: [
             { name: "Additional 1-Hour", price: 100, desc: "Additional stylist/interpreter/transport fees apply." },
             { name: "Studio Rental", price: null, desc: "Price varies by studio; booked after consultation." },
@@ -1603,7 +1603,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","1 Dress + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "3 hours", locations: "2 sites (Outdoor only)", originalPhotos: "700+", retouched: 8,
           retouchedDetail: "Up to 2 outfits.\nSNS consent: +5 retouched photos (13 total)",
-          priceSNS: 2025, priceNoSNS: null, krwSNS: 2981000,
+          priceSNS: 2085, priceNoSNS: null, krwSNS: 2981000,
           addons: [],
         },
         {
@@ -1619,7 +1619,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "6 hours", locations: "3 sites", originalPhotos: "1,000+", retouched: 25,
           retouchedDetail: "Up to 3 outfits.\nSNS consent: +5 retouched photos (30 total)",
-          priceSNS: 2680, priceNoSNS: null, krwSNS: 3951000,
+          priceSNS: 2760, priceNoSNS: null, krwSNS: 3951000,
           addons: [],
         },
       ],
@@ -1640,7 +1640,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session (1 Photographer)","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "4.5 hours", locations: "1 Indoor Studio + 1 Outdoor Site (Noeul Park)", originalPhotos: "All Original", retouched: 20,
           retouchedDetail: "Customer Selected: 20",
-          priceSNS: 2600, priceNoSNS: null, krwSNS: 3839000,
+          priceSNS: 2680, priceNoSNS: null, krwSNS: 3839000,
           addons: [
             { name: "Additional Shooting Time", price: null, desc: "Night shooting (after sunset): USD 85 per 30 min. Daytime shooting (before sunset): USD 60 per 30 min." },
             { name: "Express Retouching Service", price: 125, desc: "10 photos delivered within 10 days from photo selection date." },
@@ -1660,7 +1660,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography & Videography Session (2 Photographers)","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Approx. 2 Min Video","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "4.5 hours", locations: "1 Indoor Studio + 1 Outdoor Site (Noeul Park)", originalPhotos: "All Original", retouched: 25,
           retouchedDetail: "Customer Selected: 25",
-          priceSNS: 2950, priceNoSNS: null, krwSNS: 4354000,
+          priceSNS: 3040, priceNoSNS: null, krwSNS: 4354000,
           addons: [
             { name: "Additional Shooting Time", price: null, desc: "Night shooting (after sunset): USD 85 per 30 min. Daytime shooting (before sunset): USD 60 per 30 min." },
             { name: "Express Retouching Service", price: 125, desc: "10 photos delivered within 10 days from photo selection date." },
@@ -1686,7 +1686,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","1 Dress + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "3 hours", locations: "2 sites (Daytime+Sunset or Sunset+Night)", originalPhotos: "500+", retouched: 30,
           retouchedDetail: "Customer Selected: 30. Up to 2 outfits.",
-          priceSNS: 2035, priceNoSNS: null, krwSNS: 2997000,
+          priceSNS: 2095, priceNoSNS: null, krwSNS: 2997000,
           addons: [
             { name: "4K Videography (Younangman)", price: 657, desc: "4K cinematic highlight film approx. 3 min. No time limit, accompanies entire photoshoot. Portrait SNS video: USD 41. Original footage: USD 41. Express Retouching: USD 124." },
             { name: "Film Photography", price: 83, desc: "35mm film. Up to 30 original photos. Kodak/Fuji options. Inclusive Printing & Scanning." },
@@ -1710,7 +1710,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "5 hours", locations: "3 sites (Day+Sunset+Night)", originalPhotos: "1,000+", retouched: 45,
           retouchedDetail: "Customer Selected: 45. Up to 3 outfits.",
-          priceSNS: 2740, priceNoSNS: null, krwSNS: 4046000,
+          priceSNS: 2825, priceNoSNS: null, krwSNS: 4046000,
           addons: [
             { name: "4K Videography - Younangman", price: 657, desc: "4K cinematic highlight film approx. 3 min. No time limit, accompanies entire photoshoot. Portrait SNS video: USD 41. Original footage: USD 41. Express Retouching: USD 124." },
             { name: "4K Videography - Ownorbit", price: 665, desc: "4K cinematic highlight film approx. 2 min. Accompanies entire photoshoot. Portrait SNS video approx. 20 sec. Original footage included. Drone videography (weather permitting). Express Retouching: USD 83." },
@@ -1740,7 +1740,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","1 Dress + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "3 hours", locations: "2 sites", originalPhotos: "1,000+", retouched: 20,
           retouchedDetail: "Up to 2 outfits.",
-          priceSNS: 2200, priceNoSNS: null, krwSNS: 3243000,
+          priceSNS: 2270, priceNoSNS: null, krwSNS: 3243000,
           addons: [],
         },
         {
@@ -1756,7 +1756,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "5 hours", locations: "3 sites", originalPhotos: "1,000+", retouched: 30,
           retouchedDetail: "Up to 3 outfits.",
-          priceSNS: 2740, priceNoSNS: null, krwSNS: 4046000,
+          priceSNS: 2825, priceNoSNS: null, krwSNS: 4046000,
           addons: [],
         },
       ],
@@ -1777,7 +1777,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "4 hours", locations: "2 sites", originalPhotos: "1,000+", retouched: 20,
           retouchedDetail: "",
-          priceSNS: 2550, priceNoSNS: 2590, krwSNS: 3759000, krwNoSNS: 3823000,
+          priceSNS: 2625, priceNoSNS: 2670, krwSNS: 3759000, krwNoSNS: 3823000,
           addons: [],
         },
         {
@@ -1793,7 +1793,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "6 hours", locations: "3 sites", originalPhotos: "2,000", retouched: 30,
           retouchedDetail: "Up to 4 outfits.",
-          priceSNS: 2880, priceNoSNS: 2920, krwSNS: 4249000, krwNoSNS: 4313000,
+          priceSNS: 2965, priceNoSNS: 3010, krwSNS: 4249000, krwNoSNS: 4313000,
           addons: [],
         },
       ],
@@ -1814,7 +1814,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","1 Dress + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "3 hours", locations: "2 sites", originalPhotos: "200+", retouched: 30,
           retouchedDetail: "Customer Selected: 30",
-          priceSNS: 1790, priceNoSNS: null, krwSNS: 2632000,
+          priceSNS: 1845, priceNoSNS: null, krwSNS: 2632000,
           addons: [],
         },
         {
@@ -1830,7 +1830,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "4-5 hours", locations: "3 sites", originalPhotos: "1,000+", retouched: 40,
           retouchedDetail: "Customer Selected: 40",
-          priceSNS: 2380, priceNoSNS: null, krwSNS: 3505000,
+          priceSNS: 2450, priceNoSNS: null, krwSNS: 3505000,
           addons: [],
         },
       ],
@@ -1851,7 +1851,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","1 Suit (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "4 hours", locations: "2 sites", originalPhotos: "1,000+", retouched: 10,
           retouchedDetail: "Customer Selected: 10. Up to 2 outfits.",
-          priceSNS: 2290, priceNoSNS: null, krwSNS: 3374000,
+          priceSNS: 2360, priceNoSNS: null, krwSNS: 3374000,
           addons: [
             { name: "Studio Rental", price: null, desc: "Price varies by studio; booked after consultation." },
             { name: "Additional Dress", price: 187, desc: "Per dress." },
@@ -1872,7 +1872,7 @@ const PHOTOGRAPHERS = {
           inclusiveItems: ["Photography Session","Hair & Makeup for Bride and Groom","2 Dresses + 1 Pair of Heels","2 Suits (Shirt and Shoes NOT included)","Accessories (Veil, Hair acc)","Stylist (On Shoot Day)","1 Fresh Flower Bouquet + 1 Boutonniere","Interpreter (On Shoot Day)","Private Van with Driver (On Shoot Day)"],
           shootingTime: "7 hours", locations: "3 sites", originalPhotos: "1,000+", retouched: 20,
           retouchedDetail: "Customer Selected: 20. Up to 3 outfits.",
-          priceSNS: 2845, priceNoSNS: null, krwSNS: 4203000,
+          priceSNS: 2935, priceNoSNS: null, krwSNS: 4203000,
           addons: [
             { name: "Studio Rental", price: null, desc: "Price varies by studio; booked after consultation." },
             { name: "Additional Dress", price: 187, desc: "Per dress." },
@@ -1933,7 +1933,7 @@ function PromoBanner() {
 /* Currency */
 // Rate per 1 USD, used for add-ons and for currencies without their own package prices.
 // Set SGD / HKD to a number to show their buttons.
-const RATES = { KRW: 1350, SGD: null, HKD: null };
+const RATES = { KRW: 1310, SGD: null, HKD: null };
 const CURRENCIES = ["USD", "KRW", "SGD", "HKD"].filter((c) => c === "USD" || RATES[c]);
 const ceilTo = (v, step) => Math.ceil(v / step) * step;
 const CURRENCY_LABEL = { USD: "USD (VAT Free)", KRW: "KRW (VAT Incl.)", SGD: "SGD", HKD: "HKD" };
@@ -2524,16 +2524,8 @@ export default function App() {
     }}>
       {/* Header */}
       <div style={{ textAlign: "center", marginBottom: "16px" }}>
-        <h1 style={{
-          fontFamily: "'Pretendard', -apple-system, sans-serif",
-          fontSize: "20px",
-          fontWeight: 300,
-          letterSpacing: "4px",
-          textTransform: "uppercase",
-          color: "#111111",
-          margin: 0,
-        }}>
-          Hype Wedding
+        <h1 style={{ margin: 0, lineHeight: 0 }}>
+          <img src="/logo-dark.png" alt="Hype Wedding" style={{ height: "48px", width: "auto", display: "inline-block" }} />
         </h1>
         <div style={{ width: "40px", height: "1px", background: "#dddddd", margin: "12px auto" }} />
         <p style={{ fontSize: "12px", color: "#666", letterSpacing: "2px", textTransform: "uppercase", margin: 0 }}>
