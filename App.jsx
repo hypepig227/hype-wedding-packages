@@ -1490,6 +1490,164 @@ const PHOTOGRAPHERS = {
         },
       ],
     },
+    {
+      id: "jeju-11",
+      number: "#11",
+      name: "Leezakka Snap",
+      instagram: "@lee_zakka",
+      subPhotographers: [
+        {
+          id: "jeju-11-1",
+          number: "#11-1",
+          name: "Type A: Outdoor",
+          instagram: "@lee_zakka",
+          packages: [
+            {
+              name: "Package A",
+              subtitle: "",
+              partners: {
+                photographer: { name: "Leezakka Snap", instagram: "@lee_zakka" },
+                hmu: { name: "K Salon(Why Brush)", instagram: "@why__brush" },
+                dress: { name: "K Salon", instagram: "@k__salon" },
+                suit: { name: "Hespoke Suit", instagram: "@hespokesuit_official" },
+                bouquet: { name: "Loolloo Flower", instagram: "@loolloo_flower" },
+              },
+              inclusiveItems: ["Outdoor Photography Session (choose 3: forest, field, seasonal flowers, ocean)", "Hair & Makeup for Bride and Groom", "2 Dresses + 1 Pair of Heels", "1 Suit (Shirt and Shoes NOT included)", "Accessories (Veil, Earrings, Hair acc)", "Stylist (On Shoot Day)", "1 Fresh Flower Bouquet + 1 Boutonniere", "Interpreter (On Shoot Day)", "Private Van with Driver (On Shoot Day)", "Drone Video (approx. 30 sec edited clip)"],
+              inclusiveNotes: ["Note: Drone video is an edited clip only; original drone footage is NOT provided.", "Note: Drone filming is subject to weather conditions and is not possible in rain or strong wind."],
+              shootingTime: "4.5 - 5 hours",
+              locations: "3 outdoor sites",
+              originalPhotos: "All",
+              retouched: 30,
+              retouchedDetail: "Detailed retouch: 30",
+              priceSNS: 2535,
+              priceNoSNS: null, krwSNS: 3625000,
+              addons: [],
+            },
+            {
+              name: "Package B",
+              subtitle: "",
+              partners: {
+                photographer: { name: "Leezakka Snap", instagram: "@lee_zakka" },
+                hmu: { name: "Jeju You 1", instagram: "@jeju_you1_hair_makeup" },
+                dress: { name: "Jeju You 1", instagram: "@jeju_you1" },
+                suit: { name: "The Suit Homme", instagram: "@thesuit_rentalcenter" },
+                bouquet: { name: "Jeju You 1", instagram: "@jeju_you1" },
+              },
+              inclusiveItems: ["Outdoor Photography Session (choose 3: forest, field, seasonal flowers, ocean)", "Hair & Makeup for Bride and Groom", "2 Dresses + 1 Pair of Heels", "2 Suits (Shirt and Shoes NOT included)", "Accessories (Veil, Hair acc)", "Stylist (On Shoot Day)", "1 Fresh Flower Bouquet + 1 Boutonniere", "Interpreter (On Shoot Day)", "Private Van with Driver (On Shoot Day)", "Drone Video (approx. 30 sec edited clip)"],
+              inclusiveNotes: ["Note: Drone video is an edited clip only; original drone footage is NOT provided.", "Note: Drone filming is subject to weather conditions and is not possible in rain or strong wind."],
+              shootingTime: "4.5 - 5 hours",
+              locations: "3 outdoor sites",
+              originalPhotos: "All",
+              retouched: 30,
+              retouchedDetail: "Detailed retouch: 30",
+              priceSNS: 2740,
+              priceNoSNS: null, krwSNS: 3924000,
+              addons: [],
+            },
+          ],
+        },
+        {
+          id: "jeju-11-2",
+          number: "#11-2",
+          name: "Type B: Outdoor + Indoor",
+          instagram: "@lee_zakka",
+          packages: [
+            {
+              name: "Package A",
+              subtitle: "",
+              partners: {
+                photographer: { name: "Leezakka Snap", instagram: "@lee_zakka" },
+                hmu: { name: "K Salon(Why Brush)", instagram: "@why__brush" },
+                dress: { name: "K Salon", instagram: "@k__salon" },
+                suit: { name: "Hespoke Suit", instagram: "@hespokesuit_official" },
+                bouquet: { name: "Loolloo Flower", instagram: "@loolloo_flower" },
+              },
+              inclusiveItems: ["Photography Session (1 indoor studio + 2 outdoor sites)", "Hair & Makeup for Bride and Groom", "2 Dresses + 1 Pair of Heels", "1 Suit (Shirt and Shoes NOT included)", "Accessories (Veil, Earrings, Hair acc)", "Stylist (On Shoot Day)", "1 Fresh Flower Bouquet + 1 Boutonniere", "Interpreter (On Shoot Day)", "Private Van with Driver (On Shoot Day)", "Drone Video (approx. 30 sec edited clip)"],
+              inclusiveNotes: ["Note: Drone video is an edited clip only; original drone footage is NOT provided.", "Note: Drone filming is subject to weather conditions and is not possible in rain or strong wind."],
+              shootingTime: "4.5 - 5 hours",
+              locations: "3 sites (1 studio + 2 outdoor)",
+              originalPhotos: "All",
+              retouched: 30,
+              retouchedDetail: "Detailed retouch: 30",
+              priceSNS: 2620,
+              priceNoSNS: null, krwSNS: 3754000,
+              addons: [],
+            },
+            {
+              name: "Package B",
+              subtitle: "",
+              partners: {
+                photographer: { name: "Leezakka Snap", instagram: "@lee_zakka" },
+                hmu: { name: "Jeju You 1", instagram: "@jeju_you1_hair_makeup" },
+                dress: { name: "Jeju You 1", instagram: "@jeju_you1" },
+                suit: { name: "The Suit Homme", instagram: "@thesuit_rentalcenter" },
+                bouquet: { name: "Jeju You 1", instagram: "@jeju_you1" },
+              },
+              inclusiveItems: ["Photography Session (1 indoor studio + 2 outdoor sites)", "Hair & Makeup for Bride and Groom", "2 Dresses + 1 Pair of Heels", "2 Suits (Shirt and Shoes NOT included)", "Accessories (Veil, Hair acc)", "Stylist (On Shoot Day)", "1 Fresh Flower Bouquet + 1 Boutonniere", "Interpreter (On Shoot Day)", "Private Van with Driver (On Shoot Day)", "Drone Video (approx. 30 sec edited clip)"],
+              inclusiveNotes: ["Note: Drone video is an edited clip only; original drone footage is NOT provided.", "Note: Drone filming is subject to weather conditions and is not possible in rain or strong wind."],
+              shootingTime: "4.5 - 5 hours",
+              locations: "3 sites (1 studio + 2 outdoor)",
+              originalPhotos: "All",
+              retouched: 30,
+              retouchedDetail: "Detailed retouch: 30",
+              priceSNS: 2830,
+              priceNoSNS: null, krwSNS: 4053000,
+              addons: [],
+            },
+          ],
+        },
+        {
+          id: "jeju-11-3",
+          number: "#11-3",
+          name: "Type C: Photo + Video",
+          instagram: "@lee_zakka",
+          packages: [
+            {
+              name: "Package A",
+              subtitle: "",
+              partners: {
+                photographer: { name: "Leezakka Snap & Leezakka Movie", instagram: "@lee_zakka / @lee_zakka_movie" },
+                hmu: { name: "K Salon(Why Brush)", instagram: "@why__brush" },
+                dress: { name: "K Salon", instagram: "@k__salon" },
+                suit: { name: "Hespoke Suit", instagram: "@hespokesuit_official" },
+                bouquet: { name: "Loolloo Flower", instagram: "@loolloo_flower" },
+              },
+              inclusiveItems: ["Photo + Video Session with 2 Photographers (choose 3 outdoor sites: forest, field, seasonal flowers, ocean)", "Hair & Makeup for Bride and Groom", "2 Dresses + 1 Pair of Heels", "1 Suit (Shirt and Shoes NOT included)", "Accessories (Veil, Earrings, Hair acc)", "Stylist (On Shoot Day)", "1 Fresh Flower Bouquet + 1 Boutonniere", "Interpreter (On Shoot Day)", "Private Van with Driver (On Shoot Day)", "Leezakka Movie: 4K Pre-wedding Video (approx. 2 min) + 30 sec Highlight Video (drone scenes included)"],
+              inclusiveNotes: ["Note: Drone filming is subject to weather conditions and is not possible in rain or strong wind."],
+              shootingTime: "4.5 - 5 hours",
+              locations: "3 outdoor sites",
+              originalPhotos: "All",
+              retouched: 30,
+              retouchedDetail: "Detailed retouch: 30",
+              priceSNS: 2890,
+              priceNoSNS: null, krwSNS: 4140000,
+              addons: [],
+            },
+            {
+              name: "Package B",
+              subtitle: "",
+              partners: {
+                photographer: { name: "Leezakka Snap & Leezakka Movie", instagram: "@lee_zakka / @lee_zakka_movie" },
+                hmu: { name: "Jeju You 1", instagram: "@jeju_you1_hair_makeup" },
+                dress: { name: "Jeju You 1", instagram: "@jeju_you1" },
+                suit: { name: "The Suit Homme", instagram: "@thesuit_rentalcenter" },
+                bouquet: { name: "Jeju You 1", instagram: "@jeju_you1" },
+              },
+              inclusiveItems: ["Photo + Video Session with 2 Photographers (choose 3 outdoor sites: forest, field, seasonal flowers, ocean)", "Hair & Makeup for Bride and Groom", "2 Dresses + 1 Pair of Heels", "2 Suits (Shirt and Shoes NOT included)", "Accessories (Veil, Hair acc)", "Stylist (On Shoot Day)", "1 Fresh Flower Bouquet + 1 Boutonniere", "Interpreter (On Shoot Day)", "Private Van with Driver (On Shoot Day)", "Leezakka Movie: 4K Pre-wedding Video (approx. 2 min) + 30 sec Highlight Video (drone scenes included)"],
+              inclusiveNotes: ["Note: Drone filming is subject to weather conditions and is not possible in rain or strong wind."],
+              shootingTime: "4.5 - 5 hours",
+              locations: "3 outdoor sites",
+              originalPhotos: "All",
+              retouched: 30,
+              retouchedDetail: "Detailed retouch: 30",
+              priceSNS: 3100,
+              priceNoSNS: null, krwSNS: 4439000,
+              addons: [],
+            },
+          ],
+        },
+      ],
+    },
   ],
   seoul: [
 {
@@ -2091,7 +2249,7 @@ function RegionSelect({ onSelect }) {
       </p>
       <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", justifyContent: "center" }}>
         {[
-          { key: "jeju", label: "Jeju", sub: "10 Photographers" },
+          { key: "jeju", label: "Jeju", sub: "11 Photographers" },
           { key: "seoul", label: "Seoul", sub: "10 Photographers" },
         ].map((r) => (
           <button
@@ -2214,7 +2372,7 @@ function SubPhotographerList({ photographer, onSelect, onBack }) {
               </>
             }
             right={
-              <span style={{ color: "#555555", fontSize: "12px" }}>{sub.packages.length} {sub.packages.length === 1 ? "package" : "packages"} ›</span>
+              <span style={{ color: "#555555", fontSize: "12px", whiteSpace: "nowrap", marginLeft: "8px" }}>{sub.packages.length} {sub.packages.length === 1 ? "package" : "packages"} ›</span>
             }
           />
         ))}
